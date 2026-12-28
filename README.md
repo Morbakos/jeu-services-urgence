@@ -1,7 +1,7 @@
 # Jeu services d’urgence
 
-Prototype Godot 4.
+Prototype Godot 4 : chef des opérations sur un incendie de maison.
 
-1. Ouvrir `project.godot` avec Godot, puis F5.
-2. Déplacement : ZQSD, flèches ou glisser.
-3. « Changer de vue », puis cliquer sur la carte pour envoyer le camion.
+- Se déplacer : ZQSD, flèches ou glisser le doigt.
+- Explorer pour découvrir la victime et le danger.
+- « Envoyer une équipe ici » : elle rejoint ta position et agit sur ce qui est à portée.
